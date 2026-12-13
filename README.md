@@ -162,7 +162,8 @@ cd web-risk-and-fix
 
 cd backend
 pip install -r requirements.txt
-uvicorn main:app --reload
+type nul > app\__init__.py
+python -m uvicorn main:app --reload
 
 # Frontend
 cd ../frontend
